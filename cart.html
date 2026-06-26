@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | ShopSphere</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bag-shopping"></i>
+                ShopSphere
+            </a>
+
+            <nav class="navbar">
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="products.html">Products</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                    <li>
+                        <a href="cart.html" class="active">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Cart
+                            <span id="cart-count">0</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <button id="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- ================= PAGE BANNER ================= -->
+
+    <section class="page-banner">
+
+        <div class="container">
+
+            <h1>Shopping Cart</h1>
+
+            <p>
+                Home /
+                <span>Cart</span>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CART ================= -->
+
+    <section class="cart-section">
+
+        <div class="container">
+
+            <div class="cart-wrapper">
+
+                <!-- Cart Items -->
+
+                <div class="cart-items">
+
+                    <h2>Your Cart</h2>
+
+                    <div id="cart-items-container">
+
+                        <!-- JavaScript will insert cart items here -->
+
+                    </div>
+
+                    <div id="empty-cart" class="empty-cart">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <h2>Your Cart is Empty</h2>
+
+                        <p>
+                            Looks like you haven't added anything yet.
+                        </p>
+
+                        <a href="products.html" class="btn">
+                            Continue Shopping
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Order Summary -->
+
+                <aside class="cart-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <span>Items</span>
+                        <span id="total-items">0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">₹0.00</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>FREE</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Tax (5%)</span>
+                        <span id="tax">₹0.00</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-row total">
+
+                        <strong>Total</strong>
+
+                        <strong id="grand-total">
+                            ₹0.00
+                        </strong>
+
+                    </div>
+
+                    <button id="checkout-btn" class="btn checkout-btn">
+                        <i class="fa-solid fa-credit-card"></i>
+                        Proceed to Checkout
+                    </button>
+
+                    <button id="clear-cart" class="btn secondary-btn">
+                        <i class="fa-solid fa-trash"></i>
+                        Clear Cart
+                    </button>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= RECOMMENDED PRODUCTS ================= -->
+
+    <section class="products">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <h2 class="section-title">
+                    You May Also Like
+                </h2>
+
+                <a href="products.html" class="view-all">
+                    View All
+                </a>
+
+            </div>
+
+            <div class="product-grid" id="recommended-products">
+
+                <!-- JavaScript inserts products -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h3>ShopSphere</h3>
+
+                <p>
+                    Your trusted online shopping destination.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="products.html">Products</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Customer Service</h3>
+
+                <ul>
+
+                    <li><a href="#">Shipping Policy</a></li>
+
+                    <li><a href="#">Returns</a></li>
+
+                    <li><a href="#">Privacy Policy</a></li>
+
+                    <li><a href="#">Terms & Conditions</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Follow Us</h3>
+
+                <div class="social-icons">
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>
+                &copy; 2026 ShopSphere. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script type="module" src="js/cart.js"></script>
+
+</body>
+
+</html>
